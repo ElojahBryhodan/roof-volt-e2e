@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+Disallow: /svitla/
+Sitemap: https://elojahbryhodan.github.io/roof-volt-e2e/sitemap.xml
